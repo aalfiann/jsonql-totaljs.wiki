@@ -10,25 +10,56 @@
 - [update](#update)
 - [modify](#modify)
 - [delete](#delete)
-- [fields](#)
-- [join](#)
-- [where](#)
-- [between](#)
-- [search](#)
-- [fulltext](#)
-- [regexp](#)
-- [sort](#)
-- [take](#)
-- [skip](#)
-- [random](#)
-- [day](#)
-- [month](#)
-- [year](#)
-- [in](#)
-- [notin](#)
-- [page](#)
-- [paginate](#)
-- [scalar](#)
-- [query](#)
+- [fields](#fields)
+- [join](#join)
+- [where](#where)
+- [between](#between)
+- [search](#search)
+- [fulltext](#fulltext)
+- [regexp](#regexp)
+- [sort](#sort)
+- [take](#take)
+- [skip](#skip)
+- [random](#random)
+- [day](#day)
+- [month](#month)
+- [year](#year)
+- [in](#in)
+- [notin](#notin)
+- [page](#page)
+- [paginate](#paginate)
+- [scalar](#scalar)
+- [query](#query)
 
 ### select
+Like in RDBMS, `select` is for selecting the data.
+
+Example:
+```javascript
+var query = [
+  {
+    select:{
+      from:'',
+      where:'',
+      
+    }
+  }
+];
+```
+
+### insert
+Like in RDBMS, insert will add new data into the table.
+
+Example
+```javascript
+var query = [
+  {
+    insert:{
+      into:'',
+      values:[
+        // add new data here
+      ] 
+    }
+  }
+];
+```
