@@ -4,12 +4,14 @@
 
 ---
 
-`jsonql-totaljs` Query is support with :
+### `jsonql-totaljs` CRUD :
 - [select](#select)
 - [insert](#insert)
 - [update](#update)
 - [modify](#modify)
 - [delete](#delete)
+
+### Query features
 - [fields](#fields)
 - [join](#join)
 - [where](#where)
@@ -34,14 +36,15 @@
 ### select
 Like in RDBMS, `select` is for selecting the data.
 
+Required property for `select` :
+- **from** : name of data table.
+
 Example:
 ```javascript
 var query = [
   {
     select:{
-      from:'',
-      where:'',
-      
+      from:''
     }
   }
 ];
@@ -49,6 +52,10 @@ var query = [
 
 ### insert
 Like in RDBMS, insert will add new data into the table.
+
+Required property for `insert` :
+- **into** {string} : name of data table.
+- **values** {array} : object to insert into table.
 
 Example
 ```javascript
