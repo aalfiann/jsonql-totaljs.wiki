@@ -51,6 +51,7 @@ var query = [
   }
 ];
 ```
+> [Back to CRUD](#crud-function-)
 
 ### insert
 Like in RDBMS, insert will add new data into the table.
@@ -72,6 +73,7 @@ var query = [
   }
 ];
 ```
+> [Back to CRUD](#crud-function-)
 
 ### update
 Like in RDBMS, update will updating for data but you have to carefully because this will replace all old object with the new object.
@@ -98,6 +100,7 @@ var query = [
   }
 ];
 ```
+> [Back to CRUD](#crud-function-)
 
 ### modify
 Modify is similar with update but the difference is, this will replace old object with the new object only.
@@ -123,4 +126,22 @@ var query = [
   }
 ];
 ```
+> [Back to CRUD](#crud-function-)
 
+### delete
+Like RDBMS, delete will remove the data depend on where clause.
+- **from** {string} : name of data table. 
+- **where** {array} : where clause for delete.
+```javascript
+var query = [
+  {
+    delete: {
+      from:'data_user',
+      where:[
+        ['id','==','1']
+      ]
+    }
+  }
+];
+```
+> [Back to CRUD](#crud-function-)
