@@ -6,6 +6,8 @@ Welcome to the `jsonql-totaljs` wiki!
 - [About](#about)
 - [Get Started](#get-started)
 - [Structure](#structure)
+- [API](#api)
+- [Query](#query)
 
 
 ### About
@@ -73,4 +75,12 @@ jsonql.query(q).exec(function(err,data) {
   console.log(data);
 });
 ``` 
+>[Back to top](#table-of-contents)
+
+### API
+
+>[Back to top](#table-of-contents)
+
+### Query
+
 >[Back to top](#table-of-contents)
