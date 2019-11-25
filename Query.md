@@ -4,14 +4,14 @@
 
 ---
 
-### `jsonql-totaljs` CRUD :
+### CRUD function :
 - [select](#select)
 - [insert](#insert)
 - [update](#update)
 - [modify](#modify)
 - [delete](#delete)
 
-### Query features
+### Query features :
 - [fields](#fields)
 - [join](#join)
 - [where](#where)
@@ -32,6 +32,8 @@
 - [paginate](#paginate)
 - [scalar](#scalar)
 - [query](#query)
+
+---
 
 ### select
 Like in RDBMS, `select` is for selecting the data.
