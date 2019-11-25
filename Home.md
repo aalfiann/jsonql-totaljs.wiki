@@ -3,9 +3,13 @@
 Welcome to the `jsonql-totaljs` wiki!
 
 ## Table Of Contents
+- [About](#about)
 - [Get Started](#get-started)
 - [Structure](#structure)
 
+
+### About
+This `jsonql-totaljs` will make you easier to use NoSQL Embedded with or without Total.js Framework. If you want to learn about NoSQL Embedded you can see the documentation from Total.js Framework at [here](https://docs.totaljs.com/latest/en.html#api~DatabaseBuilder).
 
 ### Get Started
 **Install with NPM**
