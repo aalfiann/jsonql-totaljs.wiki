@@ -74,7 +74,7 @@ var query = [
 ```
 
 ### update
-Like in RDBMS, update will updating for data but you have to careful because this will replace all old object with the new object.
+Like in RDBMS, update will updating for data but you have to carefully because this will replace all old object with the new object.
 
 Required property for `update` :
 - **from** {string} : name of data table.
@@ -98,3 +98,29 @@ var query = [
   }
 ];
 ```
+
+### modify
+Modify is similar with update but the difference is, this will replace old object with the new object only.
+
+Required property for `update` :
+- **from** {string} : name of data table.
+- **where** {array} : where clause for update.
+- **set** {object} : new object for update.
+
+Example:
+```javascript
+var query = [
+  {
+    modify: {
+      from:'data_user',
+      where:[
+        ['name','==','aziz']
+      ],
+      set:{
+        name:'aziz alfian'
+      }
+    }
+  }
+];
+```
+
