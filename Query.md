@@ -46,7 +46,7 @@ Example:
 var query = [
   {
     select:{
-      from:''
+      from:'data_user'
     }
   }
 ];
@@ -64,7 +64,7 @@ Example
 var query = [
   {
     insert:{
-      into:'',
+      into:'data_user',
       values:[
         // add new data here
       ] 
@@ -74,9 +74,27 @@ var query = [
 ```
 
 ### update
-Like in RDBMS, update will updating for data but you have to careful because this will replace all object.
+Like in RDBMS, update will updating for data but you have to careful because this will replace all old object with the new object.
 
-Required structure for `update` :
-- **from**
-- **where**
-- **set**
+Required property for `update` :
+- **from** {string} : name of data table.
+- **where** {array} : where clause for update.
+- **set** {object} : new object for update.
+
+Example:
+```javascript
+var query = [
+  {
+    update: {
+      from:'data_user',
+      where:[
+        ['name','==','aziz']
+      ],
+      set:{
+        id:'1',
+        name:'aziz alfian'
+      }
+    }
+  }
+];
+```
