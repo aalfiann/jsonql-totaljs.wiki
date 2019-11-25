@@ -72,3 +72,11 @@ var query = [
   }
 ];
 ```
+
+### update
+Like in RDBMS, update will updating for data but you have to careful because this will replace all object.
+
+Required structure for `update` :
+- **from**
+- **where**
+- **set**
