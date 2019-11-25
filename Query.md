@@ -132,6 +132,8 @@ var query = [
 Like RDBMS, delete will remove the data depend on where clause.
 - **from** {string} : name of data table. 
 - **where** {array} : where clause for delete.
+
+Example:
 ```javascript
 var query = [
   {
@@ -145,3 +147,28 @@ var query = [
 ];
 ```
 > [Back to CRUD](#crud-function-)
+
+---
+
+### fields
+Choose fields to display spesific column database.
+- **fields** {array} : name of fields.
+
+Note:
+- Only be used in `select` statement.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      fields:['id','name','address'],
+      from:'data_user',
+      where:[
+        ['id','==','1']
+      ]
+    }
+  }
+];
+```
+> [Back to Query](#query-features-)
