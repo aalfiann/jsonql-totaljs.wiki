@@ -78,6 +78,50 @@ jsonql.query(q).exec(function(err,data) {
 >[Back to top](#table-of-contents)
 
 ### API
+- [jsonql.query](#jsonqlqueryobj)
+- [jsonql.exec](#jsonqlexeccallback)
+- [jsonql.promise](#jsonqlpromise)
+
+#### jsonql.query(obj)
+- **obj** {array object} - this is a query in array json formatted.
+
+Example:
+```javascript
+var obj = [
+  {
+    select:{
+      from:'user'
+    }
+  }
+];
+jsonql.query(obj);
+```
+>[Back to API](#api)
+
+#### jsonql.exec(callback)
+- **callback** - Callback will display error or data.
+
+Example:
+```javascript
+jsonql.query(obj).exec((err,data) => {
+  if(err) return console.log(err);
+  console.log(data);
+});
+```
+>[Back to API](#api)
+
+#### jsonql.promise()
+This will execute query on top promise.
+
+Example:
+```javascript
+jsonql.query(obj).promise().then(data => {
+  console.log(data);
+}).catch(error => {
+  console.log(error);
+});
+```
+>[Back to API](#api)
 
 >[Back to top](#table-of-contents)
 
