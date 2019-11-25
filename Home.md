@@ -1,5 +1,3 @@
-`Sorry, we still on progress to update this documentation. Actually you can learn from unit test while waiting for this documentation to be done.`
-
 Welcome to the `jsonql-totaljs` wiki!
 
 ## Table Of Contents
