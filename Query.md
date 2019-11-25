@@ -2,6 +2,8 @@
 
 > [< Back to home](https://github.com/aalfiann/jsonql-totaljs/wiki)
 
+---
+
 `jsonql-totaljs` Query is support with :
 - [select](#select)
 - [insert](#insert)
