@@ -7,7 +7,7 @@ Welcome to the `jsonql-totaljs` wiki!
 - [Get Started](#get-started)
 - [Structure](#structure)
 - [API](#api)
-- [Query](#query)
+- [Query](https://github.com/aalfiann/jsonql-totaljs/wiki/Query)
 
 
 ### About
@@ -122,9 +122,5 @@ jsonql.query(obj).promise().then(data => {
 });
 ```
 >[Back to API](#api)
-
->[Back to top](#table-of-contents)
-
-### Query
 
 >[Back to top](#table-of-contents)
