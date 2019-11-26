@@ -584,6 +584,10 @@ var query = [
 ];
 ```
 
+Note:
+- Only use in `select` statements.
+- Doesn't work in nested join.
+
 > [Back to Query](#query-features-)
 
 ### take
@@ -603,6 +607,10 @@ var query = [
 ];
 ```
 
+Note:
+- Only use in `select` statements.
+- Doesn't work in nested join.
+
 > [Back to Query](#query-features-)
 
 ### skip
@@ -621,6 +629,10 @@ var query = [
   }
 ];
 ```
+
+Note:
+- Only use in `select` statements.
+- Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
 
@@ -643,6 +655,10 @@ var query = [
 ];
 ```
 
+Note:
+- Only use in `select` statements.
+- Doesn't work in nested join.
+
 > [Back to Query](#query-features-)
 
 ### paginate
@@ -663,5 +679,74 @@ var query = [
   }
 ];
 ```
+
+Note:
+- Only use in `select` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### day
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### month
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### year
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### in
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### notin
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
