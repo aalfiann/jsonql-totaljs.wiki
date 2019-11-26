@@ -172,3 +172,14 @@ var query = [
 ];
 ```
 > [Back to Query](#query-features-)
+
+### join
+Join mutiple data table.
+
+Required property for `join`:
+- 
+
+Example:
+```javascript
+
+```
