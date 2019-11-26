@@ -320,3 +320,49 @@ Note:
 - Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
+
+### search
+Create a text search condition. This is ignores case-sensitive.
+
+- **search** {array} : this is a multidimensional array, so you can set multiple search clause.
+
+Array structure for `search` is `['name','value','operator']`.  
+
+search operator:  
+- [`optional`] Can contain "beg" (from begin), "end" (from end), "*" (everything).
+- Default operator is **\*** 
+
+Example single:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      search:[
+        ['name','wa']
+      ]
+    }
+  }
+];
+```
+
+Example multiple:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      search:[
+        ['name','wa'],
+        ['address','jak','beg']
+      ]
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
