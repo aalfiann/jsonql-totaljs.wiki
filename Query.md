@@ -366,3 +366,95 @@ Note:
 - Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
+
+### fulltext
+Create a fulltext search condition. This is ignores case-sensitive.
+
+- **fulltext** {array} : this is a multidimensional array, so you can set multiple fulltext clause.
+
+Array structure for `fulltext` is `['name','value','operator']`.  
+
+fulltext operator:  
+- [`optional`] Can contain "beg" (from begin), "end" (from end), "*" (everything).
+- Default operator is **\*** 
+
+Example single:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      fulltext:[
+        ['name','wa']
+      ]
+    }
+  }
+];
+```
+
+Example multiple:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      fulltext:[
+        ['name','wa'],
+        ['address','jak','beg']
+      ]
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### regexp
+Create a text search condition by regular expression. This is ignores case-sensitive.
+
+- **regexp** {array} : this is a multidimensional array, so you can set multiple regexp clause.
+
+Array structure for `regexp` is `['name','value','operator']`.  
+
+regexp operator:  
+- [`optional`] Can contain "beg" (from begin), "end" (from end), "*" (everything).
+- Default operator is **\*** 
+
+Example single:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      regexp:[
+        ['name','wa']
+      ]
+    }
+  }
+];
+```
+
+Example multiple:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      regexp:[
+        ['name','wa'],
+        ['address','jak','beg']
+      ]
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
