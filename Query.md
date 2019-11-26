@@ -372,11 +372,11 @@ Create a fulltext search condition. This is ignores case-sensitive.
 
 - **fulltext** {array} : this is a multidimensional array, so you can set multiple fulltext clause.
 
-Array structure for `fulltext` is `['name','value','operator']`.  
+Array structure for `fulltext` is `['name','value','weight']`.  
 
-fulltext operator:  
-- [`optional`] Can contain "beg" (from begin), "end" (from end), "*" (everything).
-- Default operator is **\*** 
+fulltext weight:  
+- [`optional`] Weight in percentage. For example: if you try to find 10 words and weight will be `100%` then each word must contain field. Weight `50%` will require existing of 5 words in the value from 10 searched words. Weight `0` tries to find min. `1` word from searched words..
+- Default weight is **0** 
 
 Example single:
 ```javascript
@@ -400,7 +400,7 @@ var query = [
       from:'data_user',
       fulltext:[
         ['name','wa'],
-        ['address','jak','beg']
+        ['address','jak','80%']
       ]
     }
   }
@@ -418,11 +418,7 @@ Create a text search condition by regular expression. This is ignores case-sensi
 
 - **regexp** {array} : this is a multidimensional array, so you can set multiple regexp clause.
 
-Array structure for `regexp` is `['name','value','operator']`.  
-
-regexp operator:  
-- [`optional`] Can contain "beg" (from begin), "end" (from end), "*" (everything).
-- Default operator is **\*** 
+Array structure for `regexp` is `['name','value']`.  
 
 Example single:
 ```javascript
@@ -431,7 +427,7 @@ var query = [
     select: {
       from:'data_user',
       regexp:[
-        ['name','wa']
+        ['name',/aziz/]
       ]
     }
   }
@@ -445,8 +441,8 @@ var query = [
     select: {
       from:'data_user',
       regexp:[
-        ['name','wa'],
-        ['address','jak','beg']
+        ['name',/aziz/],
+        ['address',/solo/]
       ]
     }
   }
