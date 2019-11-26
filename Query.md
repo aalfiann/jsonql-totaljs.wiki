@@ -458,6 +458,8 @@ Note:
 ### and
 Creates `and`. This `and` is already default scope for all conditions.
 
+- **and** {object} : and clause is an object.
+
 Example:
 ```javascript
 var query = [
@@ -503,6 +505,8 @@ Note:
 
 ### or
 Creates `or`.
+
+- **or** {object} : or clause is an object.
 
 Example:
 ```javascript
