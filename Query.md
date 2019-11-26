@@ -835,3 +835,62 @@ Note:
 - Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
+
+### scalar
+
+Example:
+```javascript
+
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### query
+Creates a simple condition which will be evaluated as a JS code. The code must return a `Boolean` value without `return` keyword.
+
+- **query** {string} : this value is like JS code in string.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      query:'doc.id===2 && doc.address=="jakarta"'
+    }
+  }
+];
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### random
+This will return a random items.
+
+- **random** {bool}: this value is a boolean.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      random:true
+    }
+  }
+];
+```
+
+Note:
+- Cant be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
