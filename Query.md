@@ -179,10 +179,10 @@ var query = [
 Join mutiple data table.
 
 Required property for `join`:
-- **name** : name for joined table.
-- **from** : name of data table for join.
-- **on** : identifier match fields.
-- **first** : this optional but will be required and set to **true** if you want to multiple join as nested.
+- **name** {string} : name for joined table.
+- **from** {string} : name of data table for join.
+- **on** {array} : identifier match fields.
+- **first** {bool} : this optional but will be required and set to **true** if you want to multiple join as nested.
 
 
 Example Multiple Join:
@@ -234,4 +234,48 @@ var query = [
   }
 ];
 ```
+> [Back to Query](#query-features-)
+
+### where
+Get data by condition `where`.
+- **where** {array} : this is a multidimensional array, so you can set multiple where clause.
+
+Array structure for `where` is `['name','operator','value']`.  
+
+where operators:  
+- Can contains `"=", "==", "<=", "<", ">=", ">"`.
+
+Example single:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      where:[
+        ['id','==','1']
+      ]
+    }
+  }
+];
+```
+
+Example multiple where:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      where:[
+        ['id','==','1'],
+        ['name','==','aziz']
+      ]
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements
+- Doesn't work in nested join.
+
 > [Back to Query](#query-features-)
