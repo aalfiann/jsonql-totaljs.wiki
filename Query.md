@@ -232,3 +232,4 @@ var query = [
   }
 ];
 ```
+> [Back to Query](#query-features-)
