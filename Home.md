@@ -6,6 +6,7 @@ Welcome to the `jsonql-totaljs` wiki!
 - [Structure](#structure)
 - [API](#api)
 - [Query](https://github.com/aalfiann/jsonql-totaljs/wiki/Query)
+- [Limitation](#limitation)
 
 
 ### About
@@ -120,5 +121,10 @@ jsonql.query(obj).promise().then(data => {
 });
 ```
 >[Back to API](#api)
+
+>[Back to top](#table-of-contents)
+
+### Limitation
+NoSQL Embedded with absolute path will be supported in Total.js Framework version **3.3.3**.
 
 >[Back to top](#table-of-contents)
