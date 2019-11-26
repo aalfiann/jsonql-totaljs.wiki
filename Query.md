@@ -587,21 +587,81 @@ var query = [
 > [Back to Query](#query-features-)
 
 ### take
+This will takes a specific number of documents.
 
+- **take** {string|integer} : this value is number.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      take:2
+    }
+  }
+];
+```
 
 > [Back to Query](#query-features-)
 
 ### skip
+This will skip a specific number of documents.
 
+- **skip** {string|integer} : this value is number.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      skip:2
+    }
+  }
+];
+```
 
 > [Back to Query](#query-features-)
 
 ### page
+Sets `skip` and `take` automatically according to the arguments.
 
+- **page** {array} : this is just a single array.
+
+Array structure for `page` is `['page','limit']`.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      page:[1,2]
+    }
+  }
+];
+```
 
 > [Back to Query](#query-features-)
 
 ### paginate
+Sets `skip` and `take` automatically according to the arguments. but the arguments can be string or integer.
 
+- **paginate** {array} : this is just a single array.
+
+Array structure for `paginate` is `['page','limit']`.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      paginate:['1','2']
+    }
+  }
+];
+```
 
 > [Back to Query](#query-features-)
