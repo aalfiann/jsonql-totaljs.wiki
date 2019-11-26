@@ -19,6 +19,8 @@
 - [search](#search)
 - [fulltext](#fulltext)
 - [regexp](#regexp)
+- [and](#and)
+- [or](#)
 - [sort](#sort)
 - [take](#take)
 - [skip](#skip)
