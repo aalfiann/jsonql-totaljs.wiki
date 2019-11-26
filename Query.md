@@ -857,6 +857,25 @@ var query = [
 ];
 ```
 
+Example with join:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      join:[
+        {
+          name:'transaction',
+          from:'transaction',
+          on:['user_id','user_id']
+        }
+      ],
+      scalar:['sum','transaction']
+    }
+  }
+];
+```
+
 Note:
 - Cant be used in `insert` statements.
 - Doesn't work in nested join.
