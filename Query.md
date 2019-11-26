@@ -1,5 +1,4 @@
-`Sorry, we still on progress to update this documentation. Actually you can learn from unit test while waiting for this documentation to be done.`
-
+`jsonql-totaljs` will help you more easier to use your logic as SQL Query to create queries in NoSQL Embedded.
 > [< Back to home](https://github.com/aalfiann/jsonql-totaljs/wiki)
 
 ---
