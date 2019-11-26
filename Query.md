@@ -837,10 +837,24 @@ Note:
 > [Back to Query](#query-features-)
 
 ### scalar
+Performs a scalar operation only in `join` scope. The method returns Number (for `sum`, `min`, `max`, `avg` and `count`) or `Object` (for `group`) in a response.
+
+- **scalar** {array} : this is just a single array.
+
+Array structure for `scalar` is `type, [field]`
+- `type` : Scalar type: `sum`, `min`, `max`, `avg`, `count` or `group`.
+- `field` : [`optional`] A field name (optional for `count`).
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      scalar:['count','id']
+    }
+  }
+];
 ```
 
 Note:
