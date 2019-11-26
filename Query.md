@@ -687,10 +687,27 @@ Note:
 > [Back to Query](#query-features-)
 
 ### day
+This will created a day filter.
+
+- **day** {array} : this is a multidimensional array, so you can set multiple day clause.
+
+Array structure for `day` is `['name','operator','value']`.  
+
+day operator:  
+- Can contains `"=", "==", "<=", "<", ">=", ">"`.
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      day:[
+        ['created_at','==','01']
+      ]
+    }
+  }
+];
 ```
 
 Note:
@@ -700,10 +717,27 @@ Note:
 > [Back to Query](#query-features-)
 
 ### month
+This will created a month filter.
+
+- **month** {array} : this is a multidimensional array, so you can set multiple month clause.
+
+Array structure for `month` is `['name','operator','value']`.  
+
+month operator:  
+- Can contains `"=", "==", "<=", "<", ">=", ">"`.
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      month:[
+        ['created_at','==','10']
+      ]
+    }
+  }
+];
 ```
 
 Note:
@@ -713,10 +747,27 @@ Note:
 > [Back to Query](#query-features-)
 
 ### year
+This will created a year filter.
+
+- **year** {array} : this is a multidimensional array, so you can set multiple year clause.
+
+Array structure for `year` is `['name','operator','value']`.  
+
+year operator:  
+- Can contains `"=", "==", "<=", "<", ">=", ">"`.
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      year:[
+        ['created_at','==','2019']
+      ]
+    }
+  }
+];
 ```
 
 Note:
