@@ -177,9 +177,58 @@ var query = [
 Join mutiple data table.
 
 Required property for `join`:
-- 
+- **name** : name for joined table.
+- **from** : name of data table for join.
+- **on** : identifier match fields.
+- **first** : this optional but will be required and set to **true** if you want to multiple join as nested.
 
-Example:
+
+Example Multiple Join:
 ```javascript
+var query = [
+  {
+    select: {
+      from:'data1',
+      join:[
+        {
+          name:'data2',
+          from:'data2',
+          on:['id','user_id'],
+          first:true
+        },
+        {
+          name:'data3',
+          from:'data3',
+          on:['id','user_id']
+        }
+      ]
+    }
+  }
+];
+```
 
+Example Multiple Join Nested:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data1',
+      join:[
+        {
+          name:'data2',
+          from:'data2',
+          on:['id','user_id'],
+          first:true,
+          join:[
+            {
+               name:'data3',
+               from:'data3',
+               on:['id','id']
+            }
+          ]
+        }
+      ]
+    }
+  }
+];
 ```
