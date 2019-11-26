@@ -777,10 +777,27 @@ Note:
 > [Back to Query](#query-features-)
 
 ### in
+This will creates in conditions.
+
+- **in** {array} : this is a multidimensional array, so you can set multiple in clause.
+
+Array structure for `in` is `['name','value']`.  
+
+in value:  
+- Can contain `String Array`, `Number Array`, `Boolean Array` and `Date Array`.
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      in:[
+        ['sosmed','twitter.com/ccc']
+      ]
+    }
+  }
+];
 ```
 
 Note:
@@ -790,10 +807,27 @@ Note:
 > [Back to Query](#query-features-)
 
 ### notin
+This will creates notin conditions.
+
+- **notin** {array} : this is a multidimensional array, so you can set multiple notin clause.
+
+Array structure for `notin` is `['name','value']`.  
+
+notin value:  
+- Can contain `String Array`, `Number Array`, `Boolean Array` and `Date Array`.
 
 Example:
 ```javascript
-
+var query = [
+  {
+    select: {
+      from:'data_user',
+      notin:[
+        ['sosmed','twitter.com/ccc']
+      ]
+    }
+  }
+];
 ```
 
 Note:
