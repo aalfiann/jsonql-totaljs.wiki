@@ -24,16 +24,16 @@
 - [sort](#sort)
 - [take](#take)
 - [skip](#skip)
-- [random](#random)
+- [page](#page)
+- [paginate](#paginate)
 - [day](#day)
 - [month](#month)
 - [year](#year)
 - [in](#in)
 - [notin](#notin)
-- [page](#page)
-- [paginate](#paginate)
 - [scalar](#scalar)
 - [query](#query)
+- [random](#random)
 
 ---
 
@@ -548,5 +548,60 @@ var query = [
 Note:
 - Can't be used in `insert` statements.
 - Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### sort
+This will creates a sorting.
+
+- **sort** {array} : this is just a single array.
+
+Array structure for `sort` is `['name','desc']`.
+- [`optional`] desc is a boolean.
+- Default `desc` value is `false`.
+
+Example sort ascending:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      sort:['user_id',false]
+    }
+  }
+];
+```
+
+Example sort descending:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      sort:['user_id',true]
+    }
+  }
+];
+```
+
+> [Back to Query](#query-features-)
+
+### take
+
+
+> [Back to Query](#query-features-)
+
+### skip
+
+
+> [Back to Query](#query-features-)
+
+### page
+
+
+> [Back to Query](#query-features-)
+
+### paginate
+
 
 > [Back to Query](#query-features-)
