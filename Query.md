@@ -20,7 +20,7 @@
 - [fulltext](#fulltext)
 - [regexp](#regexp)
 - [and](#and)
-- [or](#)
+- [or](#or)
 - [sort](#sort)
 - [take](#take)
 - [skip](#skip)
