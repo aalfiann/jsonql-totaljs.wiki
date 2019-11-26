@@ -1,4 +1,4 @@
-`jsonql-totaljs` will help you more easier to use your logic as SQL Query to create queries in NoSQL Embedded.
+`jsonql-totaljs` will help you more easier to use your logic as SQL Query to create queries in NoSQL Embedded. If you want to learn more about NoSQL Embedded you can see the documentation from Total.js Framework at [here](https://docs.totaljs.com/latest/en.html#api~DatabaseBuilder).
 > [< Back to home](https://github.com/aalfiann/jsonql-totaljs/wiki)
 
 ---
