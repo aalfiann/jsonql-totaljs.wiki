@@ -454,3 +454,95 @@ Note:
 - Doesn't work in nested join.
 
 > [Back to Query](#query-features-)
+
+### and
+Creates `and`. This `and` is already default scope for all conditions.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      and:{
+        where:[
+          ['name','==','aziz'],
+          ['address','==','jakarta']
+        ]
+      }
+    }
+  }
+];
+```
+
+Example mixed conditions:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      and:{
+        between:[
+          ['created_at','2019-10-02 00:00:00','2019-10-03 23:59:59']
+        ],
+        where:[
+          ['name','==','aziz'],
+          ['address','==','jakarta']
+        ]
+      }
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
+
+### or
+Creates `or`.
+
+Example:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      or:{
+        where:[
+          ['name','==','aziz'],
+          ['name','==','tika']
+        ]
+      }
+    }
+  }
+];
+```
+
+Example mixed conditions:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data_user',
+      or:{
+        between:[
+          ['created_at','2019-10-02 00:00:00','2019-10-03 23:59:59']
+        ],
+        where:[
+          ['name','==','aziz'],
+          ['name','==','tika']
+        ]
+      }
+    }
+  }
+];
+```
+
+Note:
+- Can't be used in `insert` statements.
+- Doesn't work in nested join.
+
+> [Back to Query](#query-features-)
