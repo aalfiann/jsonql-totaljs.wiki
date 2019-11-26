@@ -867,10 +867,10 @@ var query = [
         {
           name:'transaction',
           from:'transaction',
-          on:['user_id','user_id']
+          on:['user_id','user_id'],
+          scalar:['sum','transaction']
         }
-      ],
-      scalar:['sum','transaction']
+      ]
     }
   }
 ];
