@@ -40,7 +40,7 @@
 Like in RDBMS, `select` is for selecting the data.
 
 Required property for `select` :
-- **from** : name of data table.
+- **from** {string} : name of data table.
 
 Example:
 ```javascript
