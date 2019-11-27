@@ -77,7 +77,7 @@ jsonql.query(q).exec(function(err,data) {
 >[Back to top](#table-of-contents)
 
 ### API
-- [jsonql.query](#jsonqlqueryobj)
+- [jsonql.query](#jsonqlqueryq)
 - [jsonql.exec](#jsonqlexeccallback)
 - [jsonql.promise](#jsonqlpromise)
 
