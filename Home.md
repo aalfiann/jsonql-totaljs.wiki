@@ -153,6 +153,7 @@ Note:
 
 Example select:
 ```javascript
+const JsonQL = require('jsonql-totaljs');
 var jsonql = new JsonQL();
 jsonql.query([
   {
@@ -171,7 +172,8 @@ jsonql.query([
 
 Example insert:
 ```javascript
-var jsonql = new JsonQL();
+const JsonQL = require('jsonql-totaljs');
+const jsonql = new JsonQL();
 jsonql.query([
   {
     insert: {
