@@ -81,19 +81,31 @@ jsonql.query(q).exec(function(err,data) {
 - [jsonql.exec](#jsonqlexeccallback)
 - [jsonql.promise](#jsonqlpromise)
 
-#### jsonql.query(obj)
-- **obj** {array object} - this is a query in array json formatted.
+#### jsonql.query(q)
+- **q** {array|string|json} - this is a query.
 
-Example:
+Example using array:
 ```javascript
-var obj = [
+var q = [
   {
     select:{
       from:'user'
     }
   }
 ];
-jsonql.query(obj);
+jsonql.query(q);
+```
+
+Example using object string:
+```javascript
+var q = "[{select:{from:'user'}}]";
+jsonql.query(q);
+```
+
+Example using json string:
+```javascript
+var q = "[{"select":{"from":"user"}}]";
+jsonql.query(q);
 ```
 >[Back to API](#api)
 
