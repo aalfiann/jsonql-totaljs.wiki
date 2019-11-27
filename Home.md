@@ -141,6 +141,12 @@ jsonql.query(obj).promise().then(data => {
 ### Without Total.js Framework
 This library is also supported if you are not using Total.js Framework.
 
+- Install total.js from NPM
+```bash
+$ npm install total.js@beta
+```
+In this current release version of total.js is still not supported, so you have to use total.js beta. See [limitation](#limitation).
+
 Note:
 - **from** {string} : this should use absolute path.
 - **into** {string} : this should use absolute path.
@@ -185,6 +191,6 @@ jsonql.query([
 
 
 ### Limitation
-NoSQL Embedded with absolute path will be supported in Total.js Framework version **3.3.3**.
+NoSQL Embedded with **absolute path** will be supported in the next Total.js Framework version **3.3.3**. In this current version **3.3.2** still not supported.
 
 >[Back to top](#table-of-contents)
