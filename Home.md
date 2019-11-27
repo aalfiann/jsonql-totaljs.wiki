@@ -6,6 +6,7 @@ Welcome to the `jsonql-totaljs` wiki!
 - [Structure](#structure)
 - [API](#api)
 - [Query](https://github.com/aalfiann/jsonql-totaljs/wiki/Query)
+- [Without Total.js Framework](##without-totaljs-framework)
 - [Limitation](#limitation)
 
 
@@ -136,6 +137,52 @@ jsonql.query(obj).promise().then(data => {
 >[Back to API](#api)
 
 >[Back to top](#table-of-contents)
+
+### Without Total.js Framework
+This library is also supported if you are not using Total.js Framework.
+
+Note:
+- **from** {string} : this should use absolute path.
+- **into** {string} : this should use absolute path.
+
+Example select:
+```javascript
+var jsonql = new JsonQL();
+jsonql.query([
+  {
+    select: {
+      fields:['user_id','name'],
+      from:'~'+__dirname+'/fixtures/data1.nosql',
+      where:[
+        ['name','==','budi']
+      ]
+    }
+  }
+]).exec(function(err,data) {
+  console.log(data);
+});
+```
+
+Example insert:
+```javascript
+var jsonql = new JsonQL();
+jsonql.query([
+  {
+    insert: {
+      into:'~'+__dirname+'/fixtures/data1.nosql',
+      values:[
+        {
+          id:'1',
+          name:'Aziz'
+        }
+      ]
+    }
+  }
+]).exec(function(err,data) {
+  console.log(data);
+});
+```
+
 
 ### Limitation
 NoSQL Embedded with absolute path will be supported in Total.js Framework version **3.3.3**.
