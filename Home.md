@@ -20,7 +20,8 @@ $ npm install jsonql-totaljs
 
 **Usage**
 ```javascript
-const jsonql = require('jsonql-totaljs');
+const JsonQL = require('jsonql-totaljs');
+const jsonql = new JsonQL();
  
 var q = [
     {
