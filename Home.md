@@ -6,6 +6,7 @@ Welcome to the `jsonql-totaljs` wiki!
 - [Structure](#structure)
 - [API](#api)
 - [Query](https://github.com/aalfiann/jsonql-totaljs/wiki/Query)
+- [Output Format](#output-format)
 - [Without Total.js Framework](#without-totaljs-framework)
 - [Limitation](#limitation)
 
@@ -135,6 +136,48 @@ jsonql.query(obj).promise().then(data => {
 });
 ```
 >[Back to API](#api)
+
+>[Back to top](#table-of-contents)
+
+### Output Format
+This `jsonql-totaljs` output format query is  an array, which is describe like this : 
+- **status** {bool} : this is the status of query, if query success will return `true`.
+- **response** {object} : this is contains two nested property name, **data** and **count**. But this will not display if your query is error.
+- **error** {object} : this will display only when an error occured.
+
+Example success query:
+```javascript
+[
+  { 
+    status: true,
+    response: {
+      data: [
+        {
+          id: 1,
+          name: 'aziz'
+        },
+        {
+          id: 2,
+          name: 'tika'
+        }
+      ]
+    }, 
+    count: 2
+  }
+]
+```
+
+Example error query:
+```javascript
+[
+  { 
+    status: false,
+    error: {
+      // Error message will be appear here...
+    }
+  }
+]
+```
 
 >[Back to top](#table-of-contents)
 
