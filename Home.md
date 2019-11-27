@@ -154,7 +154,7 @@ Note:
 Example select:
 ```javascript
 const JsonQL = require('jsonql-totaljs');
-var jsonql = new JsonQL();
+const jsonql = new JsonQL();
 jsonql.query([
   {
     select: {
