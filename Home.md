@@ -6,7 +6,7 @@ Welcome to the `jsonql-totaljs` wiki!
 - [Structure](#structure)
 - [API](#api)
 - [Query](https://github.com/aalfiann/jsonql-totaljs/wiki/Query)
-- [Without Total.js Framework](##without-totaljs-framework)
+- [Without Total.js Framework](#without-totaljs-framework)
 - [Limitation](#limitation)
 
 
