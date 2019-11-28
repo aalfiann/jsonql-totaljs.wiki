@@ -233,6 +233,33 @@ var query = [
   }
 ];
 ```
+
+Example Multiple Join Nested Manually:
+```javascript
+var query = [
+  {
+    select: {
+      from:'data1',
+      join:[
+        {
+          name:'data2',
+          from:'data2',
+          on:['id','user_id'],
+          first:true
+        },
+        {
+          name:'data3',
+          from:'data3',
+          on:['id','id'],
+          first:true
+        }
+      ],
+      nested:['data2','data3']
+    }
+  }
+];
+```
+
 > [Back to Query](#query-features-)
 
 ### where
