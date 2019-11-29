@@ -106,7 +106,7 @@ var query = [
 ### modify
 Modify is similar with update but the difference is, this will replace old object with the new object only.
 
-Required property for `update` :
+Required property for `modify` :
 - **from** {string} : name of data table.
 - **where** {array} : where clause for update.
 - **set** {object} : new object for update.
